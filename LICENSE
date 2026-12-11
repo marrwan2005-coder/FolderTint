@@ -1,0 +1,47 @@
+FolderTint License Agreement
+
+Copyright (c) 2026 Marrwan Gamal Danewar. All rights reserved.
+
+FolderTint is free software you may use and share, but it is not open
+source. This license covers FolderTint's own program code, artwork and
+other files (the "Software"). It does not cover the third-party
+components the Software is built with or ships alongside; those keep
+their own licenses (see "Third-party components" below).
+
+1. Use. You may download, install and use the Software free of charge,
+   for any purpose, personal or commercial, on as many computers as you
+   like.
+
+2. Sharing. You may copy the Software and pass it on, as long as you
+   share it whole and unchanged, exactly as published by the author, with
+   this license and every notice intact. You may not charge for it.
+
+3. What you may not do. Except where section 5, applicable law, or a
+   third-party component's own license expressly allows it, you may not:
+   a. sell, rent, lease or sublicense the Software, or include it in a
+      paid product or service;
+   b. modify, adapt, translate or build derivative works from the
+      Software, or remove or change its name, logo, author or copyright
+      notices;
+   c. reverse engineer, decompile or disassemble the Software, or try to
+      obtain its source code.
+
+4. Ownership. The Software stays the property of its author. This license
+   grants you permission to use it, not ownership of it.
+
+5. Third-party components. The Software is built with and ships third-
+   party software that stays under its own license, including Qt 6 and
+   PySide6 (LGPL-3.0), NumPy (BSD-3-Clause), Python (PSF License) and the
+   PyInstaller bootloader (GPL-2.0 with the bootloader exception). Their
+   license texts are included with the Software (in the "licenses"
+   folder). Nothing in this license limits any right those licenses give
+   you in those components; where this license and such a license differ
+   as to a component, that component's license governs it.
+
+6. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+   OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE
+   LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+   OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+   WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
